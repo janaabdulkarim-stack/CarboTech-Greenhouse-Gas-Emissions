@@ -76,22 +76,22 @@ Code screenshot showing the model evaluation result.
 ## 📸 Project Screenshots
 
 ### Homepage
-![CarboTech Homepage](assets/homepage.png)
+![CarboTech Homepage](assets/homepage.png.png)
 
 ### Dashboard
-![CarboTech Dashboard](assets/dashboard.png)
+![CarboTech Dashboard](assets/dashboard.png.png)
 
 ### Emissions Analysis
-![Emissions Analysis](assets/emissions-analysis.png)
+![Emissions Analysis](assets/emissions-analysis.png.png)
 
-### Carbon Print Surv
-![Prediction Interface](assets/predictions.png)
+### Carbon Print Survey
+![Prediction Interface](assets/carbon-print-survey.png.png)
 
 ### Articles
-![Classification Interface](assets/classification.png)
+![Classification Interface](assets/Articles.png.png)
 
 ### model-performance
-![model-performance](assets/model-performance.png)
+![model-performance](assets/model-performance.png.png)
 
 
 ## 🏗️ System Architecture
