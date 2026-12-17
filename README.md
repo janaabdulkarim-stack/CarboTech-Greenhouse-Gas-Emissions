@@ -85,13 +85,13 @@ Code screenshot showing the model evaluation result.
 ![Emissions Analysis](assets/emissions-analysis.png.png)
 
 ### Carbon Print Survey
-![Prediction Interface](assets/carbon-print-survey.png.png)
+![Prediction Interface](assets/carbon-print-Survey.png.png)
 
 ### Articles
 ![Classification Interface](assets/Articles.png.png)
 
 ### model-performance
-![model-performance](assets/model-performance.png.png)
+![model-performance](assets/model-performance.png.jpeg)
 
 
 ## 🏗️ System Architecture
