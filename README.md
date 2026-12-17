@@ -123,6 +123,11 @@ Developed collaboratively by:
 
 CarboTech was developed as a graduation project at **King Khalid University** and presented as a research paper at the university's Sustainability and Energy Conference.
 
+## Academic Presentation
+
+The CarboTech project was presented as a research paper at the Sustainability and Energy Conference at King Khalid University.
+
+A research paper document is available.
 ## 🌱 Future Potential
 
 The platform provides a foundation for further environmental analysis, including the potential integration of Saudi Arabian emissions data to support local sustainability initiatives and align with Saudi Vision 2030.
