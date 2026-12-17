@@ -84,11 +84,15 @@ Code screenshot showing the model evaluation result.
 ### Emissions Analysis
 ![Emissions Analysis](assets/emissions-analysis.png)
 
-### Prediction Interface
+### Carbon Print Surv
 ![Prediction Interface](assets/predictions.png)
 
-### Classification Interface
+### Articles
 ![Classification Interface](assets/classification.png)
+
+### model-performance
+![model-performance](assets/model-performance.png)
+
 
 ## 🏗️ System Architecture
 
